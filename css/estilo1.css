@@ -1,0 +1,49 @@
+*
+{
+    padding:0px; margin:0px; border:3px; border-color: black; border-style: dotted;
+}
+
+body{
+    background-color: lightskyblue;
+}
+.caja1{
+    background-color: yellowgreen;
+    padding: 10px;
+    margin: 10px;
+    text-align: center;
+    font-family: "Courier New", monospace;
+}
+.caja2{
+    background-color: yellow;
+    padding: 30px;
+    margin: 10px;
+    
+}
+.caja3{
+    background-color: green;
+    padding: 10px;
+    margin: 10px;
+    text-align: center;
+    font-family: "Courier New", monospace;
+    font-size: 40px;
+}
+.caja1-1{
+    background-color: yellowgreen;
+}
+
+.hijo{
+    background-color: blanchedalmond;
+    padding:35px;
+}
+.nieto{
+    background-color: violet;
+    padding: 30px;
+}
+.bisnieto{
+    background-color:darkcyan;
+    padding: 25px;
+}
+.bisbisnieto{
+    background-color:lightcoral;
+    padding: 5px;
+}
